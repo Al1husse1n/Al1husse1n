@@ -1,6 +1,6 @@
 # 👋 Hey, I'm Ali Hussein
 
-**Full-stack dev • AI**
+**Software Engineer**
 
 Currently building things that mix real problems with code + a bit of intelligence.
 
